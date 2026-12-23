@@ -190,3 +190,11 @@ Plan to rebuild them. Automations and snapshots generally need to be recreated i
 - Mostly funnels, email and courses on a budget: [start systeme.io free](https://systeme.io/?sa=sa02894218973b0f47f4ea04bdcbbbc5ec435b3731)
 - Agency CRM, SMS, booking and client sub-accounts: [try HighLevel free for 14 days](https://affiliates.gohighlevel.com/?fp_ref=thrive-media)
 - B2B CRM and reporting: [start with HubSpot](https://www.hubspot.com)
+
+---
+
+## Want it built for you?
+
+**Thrive Media** designs and launches done-for-you websites, CRM pipelines, and AI/SEO systems. If you would rather not set up and migrate the stack yourself, [book a free strategy call with Thrive Media](https://thrivemedia.co/contact?utm_source=github&utm_medium=readme&utm_campaign=diy-to-dfy).
+
+*Thrive Media is the author Chris Lewis's agency. This is a separate done-for-you offer; the affiliate disclosure above still applies to the software links in this guide.*
