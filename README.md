@@ -181,7 +181,7 @@ Plan to rebuild them. Automations and snapshots generally need to be recreated i
 - systeme.io pricing: [https://systeme.io/pricing?sa=sa02894218973b0f47f4ea04bdcbbbc5ec435b3731](https://systeme.io/pricing?sa=sa02894218973b0f47f4ea04bdcbbbc5ec435b3731)
 - HubSpot pricing: [https://www.hubspot.com/pricing/marketing](https://www.hubspot.com/pricing/marketing) and [https://www.hubspot.com/pricing/crm](https://www.hubspot.com/pricing/crm)
 - ActiveCampaign pricing: [https://www.activecampaign.com/pricing](https://www.activecampaign.com/pricing)
-- Kartra pricing: [https://kartra.com/plans-and-pricing/](https://kartra.com/plans-and-pricing/)
+- Kartra pricing: <a href="https://go.kartra.com/idxiaroxejdj-24yisg" rel="sponsored noopener" target="_blank">https://go.kartra.com/idxiaroxejdj-24yisg</a>
 
 *Prices and features verified December 22, 2026. Vendors change pricing without notice. HighLevel's pricing page currently labels the $497/month plan "Founder"; older reviews may call it Agency Pro.*
 
